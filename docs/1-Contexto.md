@@ -1,11 +1,11 @@
 # Introdução
 
-Nosso projeto é uma aplicação que visa unir pessoas que querem doar, se desfazer de algo para pessoas que querem receber, ou acharam interessantes os itens que estão disponíveis para doação.
+Este projeto propõe o desenvolvimento de uma aplicação que visa unir pessoas que querem doar ou se desfazer de algo e pessoas que querem receber, ou acharam interessantes os itens que estão disponíveis para doação.
 
 ## Problema
-O problema que a aplicação deve sanar, é fazer com que as pessoas em vez de jogar fora simplesmente um objeto, doe ele para alguem que queira, veja necessidade de possuir o objeto com alguma finalidade ou simplesmente porque quer, em vez de simplesmente jogar fora pois não vê mais utilidade para o objeto em questão.
+O problema que a aplicação deve sanar é o excesso de lixo e o consumismo desefreado, que acaba por consumir recursos naturais excessivos. Para isso, propõe-se incentivar as pessoas para que, em vez de jogar um objeto fora, gerando lixo e desperdiçando recursos, doem ele para alguém que o deseje e veja utilidade para o objeto, assim fomentando a reutilização.
 
-O contexto para aplicação é simples. Uma pessoa quer se desfazer de um micro-ondas pois ele está fazendo um barulho alto. Uma outra pessoa está precisando de um micro-ondas pois o dela estragou e precisa de um urgente mas não quer gastar uma fortuna com um novo.
+O contexto para aplicação é simples, sendo compreendido com o seguinte exemplo: Uma pessoa quer se desfazer de um micro-ondas, pois ele está fazendo um barulho alto. Uma outra pessoa está precisando de um micro-ondas pois o dela estragou e precisa de um urgente mas não quer gastar uma fortuna com um novo. Ao utilizar o Pegue e Leve, ambos os envolvidos podem se beneficiar e, simultaneamente, promover mudanças no que diz respeito à economia circular e à reciclagem.
 
 Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
 
@@ -34,9 +34,9 @@ O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estat�
 
 ## Público-Alvo
 
-Os perfis dos publicos-alvos são desde pessoas jovens de 18 anos ate pessoas mais idosas com a faixa etaria de 65 anos. 
+Os perfis dos públicos-alvo vão desde pessoas jovens de 18 anos até pessoas mais idosas, na faixa etária de 65 anos. Por tratar-se de uma aplicação para uso geral, não há uma limitação quanto a características do usuário, com exceção à idade, que preferencialmente será limitada a adultos, por questões legais. 
 
-Onde uma pessoa idosa que está querendo doar alguma pintura pois vai se desfazer de coisas que para ela não estão são mais interessantes, e um jovem que vê uma pintura bonita para colocar em seu quarto.
+Um exemplo que pode explicar a interação desses públicos é o seguinte: uma pessoa idosa está querendo doar alguma pintura, pois vai se desfazer de coisas que para ela não estão são mais interessantes, e um jovem que vê uma pintura bonita para colocar em seu quarto. Nesse contexto, assim como em outros, o Pegue e Leve é uma ferramenta que resolverá o problema de ambos as partes envolvidas. 
 
 Adicione informações sobre o público-alvo por meio de uma descrição textual.
 
