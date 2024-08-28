@@ -1,11 +1,11 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+Nosso projeto é uma aplicação que visa unir pessoas que querem doar, se desfazer de algo para pessoas que querem receber, ou acharam interessantes os itens que estão disponíveis para doação.
 
 ## Problema
-Nesse momento você deve apresentar o problema que a sua aplicação deve  resolver. No entanto, não é a hora de comentar sobre a aplicação.
+O problema que a aplicação deve sanar, é fazer com que as pessoas em vez de jogar fora simplesmente um objeto, doe ele para alguem que queira, veja necessidade de possuir o objeto com alguma finalidade ou simplesmente porque quer, em vez de simplesmente jogar fora pois não vê mais utilidade para o objeto em questão.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de  fato existir, pois ainda não é a hora de apresentar requisitos  detalhados ou projetos.
+O contexto para aplicação é simples. Uma pessoa quer se desfazer de um micro-ondas pois ele está fazendo um barulho alto. Uma outra pessoa está precisando de um micro-ondas pois o dela estragou e precisa de um urgente mas não quer gastar uma fortuna com um novo.
 
 Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
 
@@ -34,8 +34,9 @@ O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estat�
 
 ## Público-Alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações
-hierárquicas, etc.
+Os perfis dos publicos-alvos são desde pessoas jovens de 18 anos ate pessoas mais idosas com a faixa etaria de 65 anos. 
+
+Onde uma pessoa idosa que está querendo doar alguma pintura pois vai se desfazer de coisas que para ela não estão são mais interessantes, e um jovem que vê uma pintura bonita para colocar em seu quarto.
 
 Adicione informações sobre o público-alvo por meio de uma descrição textual.
 
