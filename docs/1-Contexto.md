@@ -1,4 +1,4 @@
-# Introdução
+sssssss# Introdução
 
 Este projeto propõe o desenvolvimento de uma aplicação que visa unir pessoas que querem doar ou se desfazer de algo e pessoas que querem receber, ou acharam interessantes os itens que estão disponíveis para doação.
 
@@ -25,9 +25,7 @@ Apresente também alguns (pelo menos 2) objetivos específicos dependendo de ond
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
-
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
+Nosso projeto está sendo desenvolvido com uma justificativa para que não haja tanto desperdicio sendo que pessoas podem querer os itens ou objetos que você está disposto a jogar fora, fazendo assim com que economize diversos objetos, em vez de simplesmente jogar fora.
 
 > **Links Úteis**:
 > - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
