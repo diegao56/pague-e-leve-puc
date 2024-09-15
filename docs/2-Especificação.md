@@ -4,13 +4,15 @@ Através de uma análise do problema, foram descobertas duas personas: os doador
 ## Histórias de Usuários
 
 Com base na análise das personas forma identificadas as seguintes histórias de usuários:
-Como doador, preciso cadastrar itens para doação, para que possam ser encontrados por recebedores
-Como recebedor, gostaria de contactar um doador, a fim de organizar a retirada do item
-Como recebedor, gostaria de encontrar um catálogo de itens, para facilitar a escolha
-Como recebedor, gostaria de buscar os itens por categorias, a fim de filtrar por tipos de itens que me atendem
-Como recebedor, gostaria de aplicar feedbacks e Avaliações a doadores, para que outros recebedores possam saber se aquele doador é confiável
-Como recebedor, gostaria de filtragem os doadores por localização, para que possa contactar apenas doadores que se encontram na minha cidade
-Como doador, preciso definir a prioridade de doação, para que possa me desfazer de itens de acordo com a necessidade e urgência que me atendem
+|ID    | História de usuário |
+|HU-001| Como doador, preciso cadastrar itens para doação, para que possam ser encontrados por recebedores|
+|HU-002| Como recebedor, gostaria de contactar um doador, a fim de organizar a retirada do item|
+|HU-003| Como recebedor, gostaria de encontrar um catálogo de itens, para facilitar a escolha|
+|HU-004| Como recebedor, gostaria de buscar os itens por categorias, a fim de filtrar por tipos de itens que me atendem|
+|HU-005| Como recebedor, gostaria de aplicar feedbacks e Avaliações a doadores, para que outros recebedores possam saber se aquele doador é confiável|
+|HU-006| Como recebedor, gostaria de filtragem os doadores por localização, para que possa contactar apenas doadores que se encontram na minha cidade|
+|HU-007| Como doador, preciso definir a prioridade de doação, para que possa me desfazer de itens de acordo com a necessidade e urgência que me atendem|
+
 
 ## Requisitos
 
