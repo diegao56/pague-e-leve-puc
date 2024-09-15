@@ -5,6 +5,7 @@ Através de uma análise do problema, foram descobertas duas personas: os doador
 
 Com base na análise das personas forma identificadas as seguintes histórias de usuários:
 |ID    | História de usuário |
+|------|-----------------------------------------|
 |HU-001| Como doador, preciso cadastrar itens para doação, para que possam ser encontrados por recebedores|
 |HU-002| Como recebedor, gostaria de contactar um doador, a fim de organizar a retirada do item|
 |HU-003| Como recebedor, gostaria de encontrar um catálogo de itens, para facilitar a escolha|
