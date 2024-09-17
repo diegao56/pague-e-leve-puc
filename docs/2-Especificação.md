@@ -2,95 +2,103 @@
 
 <span style="color:red">Pré-requisitos: <a href="01-Documentação de Contexto.md"> Documentação de Contexto</a></span>
 
-Definição do problema e ideia de solução a partir da perspectiva do usuário. É composta pela definição das histórias de usuários, dos requisitos funcionais e não funcionais além das restrições do projeto.
-
-Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto
+Através de uma análise do problema, foram descobertas duas personas: os doadores, aqueles que desejam doar itens, e os recebedores, que receberão os itens doados. Avaliando o comportamento de cada um desses papéis dentro do sistema, foram levantados requisitos funcionais e não funcionais, de forma a nortear o desenvolvimento do projeto. Com sua elaboração, foram, então, também elaboradas histórias de usuários para guiar a criação do Pegue e Leve.
 
 ## Histórias de Usuários
-Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
-
-## 1) Modifique o Quadro abaixo e insira as histórias de usuários para o seu projeto:
 
 |EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
 |--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
-
-
-> **Links Úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User Stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de Usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 Common User Story Mistakes](https://airfocus.com/blog/user-story-mistakes/)
+|Doador  | Cadastrar itens para doação           | Que possam ser encontrados por recebedores               |
+|Recebedor       | Contactar um doador                 | Organizar a retirada do item |
+|Recebedor       | Encontrar um catálogo de itens                 | Facilitar a escolha |
+|Recebedor       | Buscar os itens por categorias                 | Filtrar por tipos de itens que me atendem |
+|Recebedor       | Aplicar feedbacks e avaliações a doadores                | Que outros recebedores possam saber se aquele doador é confiável |
+|Recebedor       | Filtrar os doadores por localização                 | Que possa contactar apenas doadores que se encontram na minha cidade |
+|Doador       | Definir a prioridade de doação                 | Que possa me desfazer de itens de acordo com a necessidade e urgência que me atendem |
 
 
 ## Tarefas Técnicas (Tasks)
 
-Cada história do usuário é dividida em tarefas específicas para implementação, confome o exemplo abaixo:
-
-## História de Usuário: 
-                     Como cliente, eu quero fazer login no sistema para acessar meu perfil.
+## História de Usuário HU-001: 
+                     Como doador, preciso cadastrar itens para doação, para que possam ser encontrados por recebedores.
 
 ## As tarefas técnicas referente a história podem ser:
-                   Criar a interface de login: Implementar a página com os campos de nome de usuário e senha.
-                   Criar validação de entradas: Implementar a verificação de que o usuário inseriu o nome e a senha corretos.
-                   Tratar erros de login: Implementar a lógica que exibe mensagens de erro caso nome e senha incorretos.
+                   Desenvolver a interface de cadastro de itens: Criar um formulário para inserção de detalhes do item (nome, descrição, categoria).
+                   Implementar backend para armazenar itens: Configurar banco de dados e APIs para salvar e recuperar informações dos itens.
+                   Validar dados de entrada: Garantir que os campos obrigatórios sejam preenchidos e os dados sejam válidos antes de salvar.
+                   
+## História de Usuário HU-002: 
+                     Como recebedor, gostaria de contactar um doador, a fim de organizar a retirada do item.
 
+## As tarefas técnicas referente a história podem ser:
+                   Implementar funcionalidade de contato: Permitir que recebedores enviem mensagens ou solicitações aos doadores.
+                   Criar interface de comunicação: Desenvolver uma área de mensagens ou chat entre doador e recebedor.
+                   Configurar notificações de novas mensagens: Notificar doadores quando receberem contatos de recebedores.
+                   
+## História de Usuário HU-003: 
+                     Como recebedor, gostaria de encontrar um catálogo de itens, para facilitar a escolha.
 
-## 2) Para cada história do usuário o grupo deverá criar as tarefas técnicas conforme o exemplo acima.  
+## As tarefas técnicas referente a história podem ser:
+                   Desenvolver página de catálogo de itens: Exibir listagem organizada de todos os itens disponíveis para doação.
+                   Implementar listagem dinâmica de itens: Carregar itens do banco de dados com paginação ou scroll infinito.
+                   Permitir visualização detalhada dos itens: Disponibilizar informações completas ao clicar em um item específico.
+                   
+## História de Usuário HU-004: 
+                     Como recebedor, gostaria de buscar os itens por categorias, a fim de filtrar por tipos de itens que me atendem.
+
+## As tarefas técnicas referente a história podem ser:
+                   Implementar filtragem por categoria: Permitir seleção de categorias para filtrar os itens no catálogo.
+                   Criar interface de seleção de categorias: Adicionar menus ou filtros para escolher categorias desejadas.
+                   Otimizar consultas de filtragem: Assegurar que a busca por categorias seja rápida e eficiente no banco de dados.
+                   
+## História de Usuário HU-005: 
+                     Como recebedor, gostaria de aplicar feedbacks e avaliações a doadores, para que outros recebedores possam saber se aquele doador é confiável.
+
+## As tarefas técnicas referente a história podem ser:
+                   Implementar sistema de avaliações: Criar funcionalidade para recebedores avaliarem e comentarem sobre doadores.
+                   Armazenar feedbacks no banco de dados: Adicionar tabelas ou campos para salvar avaliações e comentários.
+                   Exibir avaliações nos perfis dos doadores: Mostrar média de avaliações e comentários nos perfis públicos.
+                   
+## História de Usuário HU-006: 
+                     Como recebedor, gostaria de filtrar os doadores por localização, para que possa contactar apenas doadores que se encontram na minha cidade.
+
+## As tarefas técnicas referente a história podem ser:
+                   Coletar informações de localização dos doadores: Incluir campos de cidade e estado no cadastro dos doadores.
+                   Implementar filtragem por localização: Permitir que recebedores filtrem itens ou doadores com base na localização.
+                   Atualizar interface de busca: Adicionar opções de filtro por localização nos mecanismos de busca.
+                   
+## História de Usuário HU-007: 
+                     Como doador, preciso definir a prioridade de doação, para que possa me desfazer de itens de acordo com a necessidade e urgência que me atendem.
+
+## As tarefas técnicas referente a história podem ser:
+                   Adicionar campo de prioridade no cadastro de itens: Permitir que doadores definam a prioridade ao cadastrar um item.
+                   Atualizar banco de dados para incluir prioridade: Modificar o esquema de dados para armazenar níveis de prioridade.
+                   Exibir prioridade nos itens listados: Mostrar indicadores de prioridade no catálogo e permitir ordenação ou filtragem por esse critério.
 
 ## Requisitos
-
-As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto. Para determinar a prioridade de requisitos, aplicar uma técnica de priorização de requisitos e detalhar como a técnica foi aplicada.
-
-## 3) Modifique os Quadros abaixo e insira os Requisitos Funcionais e Não Funcionais para o seu projeto:
 
 ### Requisitos Funcionais
 
 |ID    | Descrição do Requisito  | Prioridade |
 |------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+|RF-001| Cadastrar itens para doação | ALTA | 
+|RF-002| Possibilitar que o usuário contate um doador   | ALTA |
+|RF-003| Oferecer um catálogo de itens, facilitando sua escolha   | ALTA |
+|RF-004| Buscar itens por categorias   | MÉDIA |
+|RF-005| Aplicar feedback e avaliações de doadores e suas doações   | BAIXA |
+|RF-006| Filtrar por localização de doadores   | ALTA |
+|RF-007| Definir prioridade de doação, como urgente ou não urgente   | BAIXA |
 
 ### Requisitos não Funcionais
 
 |ID     | Descrição do Requisito  |Prioridade |
 |-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
-
-Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
-
-- [Requisitos Funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos Não Funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-
-Lembre-se que cada requisito deve corresponder à uma e somente uma
-característica alvo da sua solução. Além disso, certifique-se de que
-todos os aspectos capturados nas Histórias de Usuário foram cobertos.
-
-
-## 4) Modifique os Quadros abaixo e insira as Restrições para o seu projeto:
-
+|RNF-001| O sistema deve ser responsivo para rodar em telas web | MÉDIA | 
+|RNF-002| O sistema deve impedir menores de idade de utilizar a plataforma |  ALTA | 
 
 ## Restrições
 
-O projeto está restrito pelos itens apresentados na tabela a seguir.
-
 |ID| Restrição                                               |
 |--|---------------------------------------------------------|
-|01| O software deve ser compatível com Windows e Linux.     |
-|02| O sistema deve ser desenvolvido utilizando Java e MySQL.|
-
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+|01| O projeto deverá ser entregue até o final do semestre.     |
+|02| O projeto deverá ser desenvolvido exclusivamente pelos membros da equipe.|
