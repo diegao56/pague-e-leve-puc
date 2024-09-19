@@ -31,9 +31,10 @@ Através de uma análise do problema, foram descobertas duas personas: os doador
                      Como recebedor, gostaria de contactar um doador, a fim de organizar a retirada do item.
 
 ## As tarefas técnicas referente a história podem ser:
-                   Implementar funcionalidade de contato: Permitir que recebedores enviem mensagens ou solicitações aos doadores.
-                   Criar interface de comunicação: Desenvolver uma área de mensagens ou chat entre doador e recebedor.
-                   Configurar notificações de novas mensagens: Notificar doadores quando receberem contatos de recebedores.
+                   Adicionar campos de telefone ou email ao banco de dados: Incluir no banco de dados campos para armazenar as informações de contato dos doadores, como telefone e email.
+                   Atualizar formulário de cadastro dos doadores: Modificar a interface de cadastro para permitir que doadores insiram seus dados de contato de forma opcional ou obrigatória,
+                   conforme a política de privacidade.
+                   Exibir informações de contato aos recebedores: Disponibilizar os dados de contato do doador na página de detalhes do item, permitindo que o recebedor entre em contato diretamente.
                    
 ## História de Usuário HU-003: 
                      Como recebedor, gostaria de encontrar um catálogo de itens, para facilitar a escolha.
