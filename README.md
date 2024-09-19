@@ -6,7 +6,7 @@
 
 `2 Semestre`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Este projeto propõe o desenvolvimento de uma aplicação inovadora que tem como objetivo conectar pessoas interessadas em doar ou se desfazer de itens que já não utilizam com aquelas que desejam receber ou que se interessam pelos objetos disponíveis para doação. A plataforma atuará como um intermediário eficiente, facilitando a comunicação e a interação entre doadores e receptores, promovendo a reutilização de recursos e contribuindo para a redução do desperdício. Ao unir indivíduos dispostos a doar com aqueles que buscam por itens específicos ou que simplesmente encontram valor nos objetos oferecidos, a aplicação não apenas incentiva a prática da doação, mas também fortalece os laços comunitários. Além disso, ao simplificar o processo de doação, espera-se promover uma cultura de compartilhamento e sustentabilidade, prolongando a vida útil dos bens através de novos usuários e reduzindo o impacto ambiental.
 
 ## Integrantes
 
@@ -17,7 +17,7 @@ Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo de
 
 ## Orientador
 
-* Nome completo do professor 1
+* Juliana Padilha
 
 ## Instruções de utilização
 
