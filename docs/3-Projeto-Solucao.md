@@ -62,74 +62,43 @@ _Apresente o modelo de dados por meio de um modelo relacional que contemple todo
 
 O Modelo ER representa através de um diagrama como as entidades (coisas, objetos) se relacionam entre si na aplicação interativa.]
 
-As referências abaixo irão auxiliá-lo na geração do artefato “Modelo ER”.
-
-> - [Como fazer um diagrama entidade relacionamento | Lucidchart](https://www.lucidchart.com/pages/pt/como-fazer-um-diagrama-entidade-relacionamento)
-
 #### 4.3.2 Esquema Relacional
 
-O Esquema Relacional corresponde à representação dos dados em tabelas juntamente com as restrições de integridade e chave primária.
- 
-As referências abaixo irão auxiliá-lo na geração do artefato “Esquema Relacional”.
-
-> - [Criando um modelo relacional - Documentação da IBM](https://www.ibm.com/docs/pt-br/cognos-analytics/10.2.2?topic=designer-creating-relational-model)
-
-![Exemplo de um modelo relacional](images/modeloRelacional.png "Exemplo de Modelo Relacional.")
+![Modelo Relacional Pegue e Leve](images/modeloRelacional.png "Modelo Relacional Pegue e Leve.")
 ---
 
 
 #### 4.3.3 Modelo Físico
 
-Insira aqui o script de criação das tabelas do banco de dados.
+-- Criação da tabela Usuário
+CREATE TABLE Usuario (
+    Email VARCHAR(100) PRIMARY KEY,
+    Senha VARCHAR(255) NOT NULL,
+    DataNascimento DATE NOT NULL,
+    Telefone VARCHAR(20) NOT NULL,
+    Cidade VARCHAR(100) NOT NULL,
+    Foto VARCHAR(255) NOT NULL,
+    MediaAvaliacao DECIMAL(3, 2) NOT NULL,
+    InteressesEmDoacoes TEXT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-Veja um exemplo:
-
-<code>
-
- -- Criação da tabela Médico
-CREATE TABLE Medico (
-    MedCodigo INTEGER PRIMARY KEY,
-    MedNome VARCHAR(100)
-);
-
-
--- Criação da tabela Paciente
-CREATE TABLE Paciente (
-    PacCodigo INTEGER PRIMARY KEY,
-    PacNome VARCHAR(100)
-);
-
--- Criação da tabela Consulta
-CREATE TABLE Consulta (
-    ConCodigo INTEGER PRIMARY KEY,
-    MedCodigo INTEGER,
-    PacCodigo INTEGER,
-    Data DATE,
-    FOREIGN KEY (MedCodigo) REFERENCES Medico(MedCodigo),
-    FOREIGN KEY (PacCodigo) REFERENCES Paciente(PacCodigo)
-);
-
--- Criação da tabela Medicamento
-CREATE TABLE Medicamento (
-    MdcCodigo INTEGER PRIMARY KEY,
-    MdcNome VARCHAR(100)
-);
-
--- Criação da tabela Prescricao
-CREATE TABLE Prescricao (
-    ConCodigo INTEGER,
-    MdcCodigo INTEGER,
-    Posologia VARCHAR(200),
-    PRIMARY KEY (ConCodigo, MdcCodigo),
-    FOREIGN KEY (ConCodigo) REFERENCES Consulta(ConCodigo),
-    FOREIGN KEY (MdcCodigo) REFERENCES Medicamento(MdcCodigo)
-);
-
-</code>
-
-Este script deverá ser incluído em um arquivo .sql na pasta src\bd.
-
-
+-- Criação da tabela Doação
+CREATE TABLE Doacao (
+    DoacaoID INT AUTO_INCREMENT PRIMARY KEY,
+    Doador VARCHAR(100) NOT NULL,
+    Fotos VARCHAR(255) NOT NULL,
+    Titulo VARCHAR(255) NOT NULL,
+    Categoria VARCHAR(100) NOT NULL,
+    Contato VARCHAR(50) NOT NULL,
+    Cidade VARCHAR(100) NOT NULL,
+    Descricao TEXT NOT NULL,
+    Encerrada TINYINT(1) NOT NULL,
+    Prioridade INT NOT NULL,
+    EntregaOuRetirada ENUM('Entrega', 'Retirada') NOT NULL,
+    Avaliacao DECIMAL(3, 2) NOT NULL,
+    FOREIGN KEY (Doador) REFERENCES Usuario(Email),
+    INDEX idx_Doador (Doador)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 
 ### 4.4. Tecnologias
