@@ -100,6 +100,6 @@ CREATE TABLE Doacao (
 | ---            | ---             |
 | SGBD           | MySQL           |
 | Front end      | HTML+CSS+JS     |
-| Back end       | Java SpringBoot |
+| Back end       | JS |
 | Deploy         | Github Pages    |
 
