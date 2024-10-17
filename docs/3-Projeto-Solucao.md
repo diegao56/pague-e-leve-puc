@@ -9,12 +9,8 @@ DIAGRAMA DE ARQUITETURA(./images/diagrama.png)
 
  Inclua um diagrama da solução e descreva os módulos e as tecnologias
  que fazem parte da solução. Discorra sobre o diagrama.
- 
- **Exemplo do diagrama de Arquitetura**:
- 
- ![Exemplo de Arquitetura](./images/diagrama.png)
- 
 
+ 
 ### 4.2. Protótipos de telas
 
 Visão geral da interação do usuário pelas telas do sistema e protótipo interativo das telas com as funcionalidades que fazem parte do sistema (wireframes).
