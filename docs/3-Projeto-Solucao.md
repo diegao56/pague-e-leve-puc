@@ -4,8 +4,7 @@
 
 ## 4.1. Arquitetura da solução
 
-
-DIAGRAMA DE ARQUITETURA(./images/diagrama.png)
+![Diagrama de Arquitetura](images/diagrama.png)
 
  Inclua um diagrama da solução e descreva os módulos e as tecnologias
  que fazem parte da solução. Discorra sobre o diagrama.
