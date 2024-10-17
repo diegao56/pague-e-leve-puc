@@ -5,7 +5,7 @@
 ## 4.1. Arquitetura da solução
 
 
-......  COLOQUE AQUI O SEU TEXTO E O DIAGRAMA DE ARQUITETURA .......
+DIAGRAMA DE ARQUITETURA(./images/diagrama.png)
 
  Inclua um diagrama da solução e descreva os módulos e as tecnologias
  que fazem parte da solução. Discorra sobre o diagrama.
