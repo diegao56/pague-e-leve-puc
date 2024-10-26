@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro do Usuário</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/a9d498e403.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo"></div>
+      <div class="search-container">
+        <input type="text" id="search" aria-label="Campo de pesquisa" />
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      </div>
+      <div class="hamburger-menu">
+        <i class="fa fa-bars"></i>
+      </div>
+      <nav class="navbar">
+        <a href="#">Categorias</a>
+        <a href="#">Entrar</a>
+        <a href="#">Doar</a>
+      </nav>
+    </header>
+    <main>
+      <div class="form-container">
+        <h2 id="form-title">Cadastro</h2>
+        <div class="form-content">
+          <form id="cadastro-form">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Digite seu email" />
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="Digite sua senha" />
+
+            <label for="dataNascimento">Data de Nascimento</label>
+            <input type="date" id="dataNascimento" />
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" placeholder="Digite seu telefone" />
+
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" placeholder="Digite sua cidade" />
+
+            <label for="foto">Foto</label>
+            <div class="file-upload">
+              <input
+                type="file"
+                id="foto"
+                accept="image/*"
+                onchange="previewImage(event)"
+              />
+              <label for="foto" id="file-label">Carregar imagem</label>
+              <img
+                id="preview"
+                src="#"
+                alt="Preview da Imagem"
+                style="display: none"
+              />
+            </div>
+
+            <div class="button-group">
+              <button
+                type="button"
+                id="cadastro-button"
+                class="toggle-cadastro"
+              >
+                Cadastrar
+              </button>
+              <button type="button" id="login-button" class="toggle-login">
+                Logar
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <!-- Novo contêiner para o formulário de login -->
+      <div class="form-container-2 hidden">
+        <h2>Login</h2>
+        <form id="login-form">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" placeholder="Digite seu email" />
+          <label for="login-senha">Senha</label>
+          <input
+            type="password"
+            id="login-senha"
+            placeholder="Digite sua senha"
+          />
+          <div class="button-group">
+            <button type="button" id="login-form-button" class="toggle-login">
+              Logar
+            </button>
+            <button
+              type="button"
+              id="cadastro-form-button"
+              class="toggle-cadastro"
+            >
+              Cadastrar
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2024 - Pegue e Leve. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
