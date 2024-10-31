@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding-top: 60px; 
+}
+
+header {
+  position: fixed;
+  top: 0;
+  background-color: #e995f7;
+  width: 100%;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  z-index: 1000;
+}
+
+header .logo {
+  background-color: black;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+header .logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.search-container {
+  position: relative;
+  display: inline-block;
+  margin-right: auto;
+}
+
+#search {
+  width: 250px;
+  padding: 10px;
+  padding-right: 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eaeaea;
+  color: #333;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: black;
+  cursor: pointer;
+}
+
+header nav {
+  display: flex;
+  gap: 10px;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 15px;
+  border-radius: 15px;
+}
+
+header nav a:first-child {
+  background-color: #a9a9a9;
+}
+
+header nav a:nth-child(2) {
+  background-color: #74b4fc;
+}
+
+header nav a:last-child {
+  background-color: #000;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  width: 90%;
+  max-width: 800px;
+  border: 4px solid #99aaff;
+  border-radius: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  border: 5px solid #99aaff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card {
+  width: 700px; 
+  padding: 40px;
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.profile-picture {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px; 
+  height: 200px; 
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.profile-rating {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  text-align: center;
+  color: #ffcc00;
+  font-size: 30px; 
+  margin-top: 20px;
+}
+
+.button-group {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+.button-group button {
+  width: 100%;
+  padding: 20px;
+  font-size: 20px; 
+  font-weight: bold;
+  color: #fff;
+  background-color: #e995f7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button-group button:hover {
+  background-color: #d47ae7;
+}
+
+.profile-info {
+  grid-column: 1 / 3;
+  grid-row: 3 / 4;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+.profile-field {
+  background-color: #333;
+  color: #fff;
+  padding: 15px; 
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px; 
+}
+
+
+.field1 {
+  grid-column: 1 / 2;
+}
+
+.field2 {
+  grid-column: 2 / 3;
+}
+
+.field3 {
+  grid-column: 1 / 2;
+}
+
+.field4 {
+  grid-column: 2 / 3;
+}
+
+.field5 {
+  grid-column: 1 / 2;
+}
+
+.field6 {
+  grid-column: 2 / 3;
+}
+
+@media (max-width: 768px) {
+  .profile-container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .profile-card {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+  }
+
+  .button-group {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    width: 100%;
+    flex-direction: row;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #e995f7;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-weight: bold;
+  font-size: 15px;
+  z-index: 1000;
+}
