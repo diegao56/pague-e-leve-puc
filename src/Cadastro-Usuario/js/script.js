@@ -1,8 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
-  // Ajuste da navbar com base no estado de login
   const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
-  const doarButton = document.querySelector(".navbar a:nth-child(3)");
   const entrarButton = document.querySelector(".navbar a:nth-child(2)");
+  const doarButton = document.querySelector(".navbar a:nth-child(3)");
 
   if (usuarioLogado) {
     // Usuário está logado
