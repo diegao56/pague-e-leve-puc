@@ -1,5 +1,26 @@
-// Validações dos campos do formulário e reset após salvar
 document.addEventListener("DOMContentLoaded", function () {
+  // Ajuste da navbar com base no estado de login
+  const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
+  const doarButton = document.querySelector(".navbar a:nth-child(3)");
+  const entrarButton = document.querySelector(".navbar a:nth-child(2)");
+
+  if (usuarioLogado) {
+    // Usuário está logado
+    entrarButton.textContent = "Perfil";
+    entrarButton.href = "/src/Perfil/perfil.html";
+    doarButton.style.display = "inline-block"; // Exibe o botão "Doar"
+  } else {
+    // Usuário não está logado
+    entrarButton.textContent = "Entrar";
+    entrarButton.href = "/src/Cadastro-Usuario/cadastro.html";
+    doarButton.style.display = "none"; // Oculta o botão "Doar" para usuários não logados
+
+    // Redireciona para a página de login/cadastro caso tente acessar sem estar logado
+    alert("Você precisa estar logado para acessar a página de doações!");
+    window.location.href = "/src/Cadastro-Usuario/cadastro.html";
+  }
+
+  // Validações dos campos do formulário e reset após salvar
   const form = document.getElementById("doacao-form");
   const fileInput = document.getElementById("foto");
   const fileLabel = document.getElementById("file-label");
