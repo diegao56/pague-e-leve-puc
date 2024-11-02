@@ -29,32 +29,80 @@
       </div>
       <nav class="navbar">
         <a href="#">Categorias</a>
-        <a href="#">Entrar</a>
-        <a href="#">Doar</a>
+        <a href="/src/Cadastro-Usuario/cadastro.html">Entrar</a>
+        <a href="/src/Cadastro-Doacoes/doacoes.html">Doar</a>
       </nav>
     </header>
     <main>
       <div class="form-container">
-        <h2 id="form-title">Cadastro</h2>
+        <h2 id="form-title">Cadastro de Usuário</h2>
         <div class="form-content">
           <form id="cadastro-form">
             <label for="nome">Nome</label>
             <input type="text" id="nome" placeholder="Digite seu nome" />
+            <span class="error-message" id="nome-error"
+              >O nome deve ter pelo menos 3 caracteres.</span
+            >
 
             <label for="email">Email</label>
             <input type="email" id="email" placeholder="Digite seu email" />
+            <span class="error-message" id="email-error"
+              >Insira um email válido.</span
+            >
 
             <label for="senha">Senha</label>
-            <input type="password" id="senha" placeholder="Digite sua senha" />
+            <div class="password-container">
+              <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+              />
+              <span
+                class="toggle-password"
+                onclick="togglePasswordVisibility('senha', 'toggle-eye')"
+              >
+                <i class="fas fa-eye" id="toggle-eye"></i>
+              </span>
+            </div>
+            <span class="error-message" id="senha-error"
+              >A senha deve ter pelo menos 8 caracteres.</span
+            >
+
+            <label for="confirmaSenha">Confirmar Senha</label>
+            <div class="password-container">
+              <input
+                type="password"
+                id="confirmaSenha"
+                placeholder="Confirme sua senha"
+              />
+              <span
+                class="toggle-password"
+                onclick="togglePasswordVisibility('confirmaSenha', 'toggle-eye-confirm')"
+              >
+                <i class="fas fa-eye" id="toggle-eye-confirm"></i>
+              </span>
+            </div>
+            <span class="error-message" id="confirmaSenha-error"
+              >As senhas não coincidem.</span
+            >
 
             <label for="dataNascimento">Data de Nascimento</label>
             <input type="date" id="dataNascimento" />
+            <span class="error-message" id="dataNascimento-error"
+              >Por favor, insira uma data válida.</span
+            >
 
             <label for="telefone">Telefone</label>
             <input type="tel" id="telefone" placeholder="Digite seu telefone" />
+            <span class="error-message" id="telefone-error"
+              >Insira um telefone válido.</span
+            >
 
             <label for="cidade">Cidade</label>
             <input type="text" id="cidade" placeholder="Digite sua cidade" />
+            <span class="error-message" id="cidade-error"
+              >A cidade deve ter pelo menos 3 caracteres.</span
+            >
 
             <label for="foto">Foto</label>
             <div class="file-upload">
@@ -95,13 +143,22 @@
           <label for="login-email">Email</label>
           <input type="email" id="login-email" placeholder="Digite seu email" />
           <label for="login-senha">Senha</label>
-          <input
-            type="password"
-            id="login-senha"
-            placeholder="Digite sua senha"
-          />
+          <div class="password-container">
+            <input
+              type="password"
+              id="login-senha"
+              placeholder="Digite sua senha"
+              required
+            />
+            <span
+              class="toggle-password"
+              onclick="togglePasswordVisibility('login-senha', 'toggle-eye-login')"
+            >
+              <i class="fas fa-eye" id="toggle-eye-login"></i>
+            </span>
+          </div>
           <div class="button-group">
-            <button type="button" id="login-form-button" class="toggle-login">
+            <button type="submit" id="login-form-button" class="toggle-login">
               Logar
             </button>
             <button
