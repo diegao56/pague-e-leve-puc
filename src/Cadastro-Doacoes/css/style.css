@@ -130,11 +130,11 @@ main {
 .form-container {
   background-color: #ffffff;
   border: 10px solid #74b4fc;
-  padding: 20px 40px;
+  padding: 10px 40px;
   border-radius: 10px;
   width: 500px;
   text-align: center;
-  transform: translateY(-30px);
+  transform: translateY(10px);
 }
 
 .form-container h2 {
@@ -147,7 +147,7 @@ form {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 15px;
+  gap: 12px;
   width: 100%;
 }
 
