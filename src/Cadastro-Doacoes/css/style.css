@@ -334,20 +334,20 @@ footer {
 }
 
 .is-invalid {
-  border: 2px solid #e74c3c !important; /* Vermelho para erro */
+  border: 2px solid #e74c3c !important;
   border-radius: 5px;
 }
 
 .is-valid {
-  border: 2px solid #2ecc71 !important; /* Verde para sucesso */
+  border: 2px solid #2ecc71 !important;
   border-radius: 5px;
 }
 
 .error-message {
   color: #e74c3c;
   font-size: 12px;
-  margin-top: -5px; /* Ajuste para aproximar o span do campo */
-  margin-bottom: 10px; /* Dá um espaço extra entre o span e o próximo elemento */
+  margin-top: -5px;
+  margin-bottom: 10px;
   display: none;
 }
 
@@ -358,9 +358,9 @@ footer {
 }
 
 #form-message.success {
-  color: #2ecc71; /* Verde para sucesso */
+  color: #2ecc71;
 }
 
 #form-message.error {
-  color: #e74c3c; /* Vermelho para erro */
+  color: #e74c3c;
 }
