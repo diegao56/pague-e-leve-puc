@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de Doações</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/a9d498e403.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <!-- Reaproveitando a navbar -->
+      <a href="/src/Home/home.html">
+        <div class="logo">
+          <img
+            src="/src/imagens/Pegue e Leve-Logo-Ícone-Transparente.png"
+            alt="Logo"
+          />
+        </div>
+      </a>
+      <div class="search-container">
+        <input type="text" id="search" aria-label="Campo de pesquisa" />
+        <button class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+      <div class="hamburger-menu">
+        <i class="fa fa-bars"></i>
+      </div>
+      <nav class="navbar">
+        <a href="#">Categorias</a>
+        <a href="#">Entrar</a>
+        <a href="#">Doar</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="form-container">
+        <h2>Cadastro de Doação</h2>
+        <form id="doacao-form">
+          <label for="titulo">Título da Doação</label>
+          <input
+            type="text"
+            id="titulo"
+            placeholder="Digite o título da doação"
+          />
+          <span class="error-message" id="titulo-error"
+            >O título deve ter pelo menos 3 caracteres.</span
+          >
+
+          <label for="descricao">Descrição</label>
+          <input
+            type="text"
+            id="descricao"
+            placeholder="Descreva o item a ser doado"
+          />
+          <span class="error-message" id="descricao-error"
+            >A descrição deve ter pelo menos 10 caracteres.</span
+          >
+
+          <label for="categoria">Categoria</label>
+          <select id="categoria">
+            <option value="">Selecione uma categoria</option>
+            <option value="roupas">Roupas</option>
+            <option value="eletronicos">Eletrônicos</option>
+            <option value="moveis">Móveis</option>
+            <option value="alimentos">Alimentos</option>
+            <option value="outros">Outros</option>
+          </select>
+          <span class="error-message" id="categoria-error"
+            >Por favor, selecione uma categoria.</span
+          >
+
+          <label for="quantidade">Quantidade</label>
+          <input
+            type="number"
+            id="quantidade"
+            min="1"
+            placeholder="Número de itens"
+          />
+          <span class="error-message" id="quantidade-error"
+            >Insira uma quantidade válida maior que zero.</span
+          >
+
+          <label for="dataDisponibilidade">Data de Disponibilidade</label>
+          <input type="date" id="dataDisponibilidade" />
+          <span class="error-message" id="dataDisponibilidade-error"
+            >Por favor, insira uma data válida a partir de hoje.</span
+          >
+
+          <label for="localizacao">Localização</label>
+          <input type="text" id="localizacao" placeholder="Cidade e bairro" />
+          <span class="error-message" id="localizacao-error"
+            >Por favor, insira a localização com cidade e bairro.</span
+          >
+
+          <label for="foto">Foto da Doação</label>
+          <div class="file-upload">
+            <input
+              type="file"
+              id="foto"
+              accept="image/*"
+              onchange="previewImage(event)"
+            />
+            <label for="foto" id="file-label">Carregar imagem</label>
+            <img
+              id="preview"
+              src="#"
+              alt="Preview da Imagem"
+              style="display: none"
+            />
+          </div>
+
+          <div class="button-group">
+            <button type="submit" id="salvar-button" class="toggle-cadastro">
+              Salvar
+            </button>
+            <button type="button" id="cancelar-button" class="toggle-login">
+              Cancelar
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 - Pegue e Leve. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+      function previewImage(event) {
+        const preview = document.getElementById("preview");
+        const fileLabel = document.getElementById("file-label");
+        const file = event.target.files[0];
+        const reader = new FileReader();
+
+        reader.onload = function () {
+          preview.src = reader.result;
+          preview.style.display = "block";
+          fileLabel.textContent = "Imagem selecionada";
+        };
+
+        if (file) {
+          reader.readAsDataURL(file);
+        } else {
+          preview.style.display = "none";
+          fileLabel.textContent = "Carregar imagem";
+        }
+      }
+    </script>
+  </body>
+</html>
