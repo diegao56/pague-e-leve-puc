@@ -1,21 +1,11 @@
 document.addEventListener("DOMContentLoaded", function () {
   const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
-  const entrarButton = document.querySelector(".navbar a:nth-child(2)");
-  const doarButton = document.querySelector(".navbar a:nth-child(3)");
+  const doacaoFormContainer = document.getElementById("doacao-form-container");
 
   if (usuarioLogado) {
-    // Usuário está logado
-    entrarButton.textContent = "Perfil";
-    entrarButton.href = "/src/Perfil/perfil.html";
-    doarButton.style.display = "inline-block"; // Exibe o botão "Doar"
+    doacaoFormContainer.style.display = "block"; // Exibe o formulário se o usuário estiver logado
   } else {
-    // Usuário não está logado
-    entrarButton.textContent = "Entrar";
-    entrarButton.href = "/src/Cadastro-Usuario/cadastro.html";
-    doarButton.style.display = "none"; // Oculta o botão "Doar"
-
-    // Redireciona para a página de login/cadastro
-    alert("Você precisa estar logado para acessar esta página!");
+    alert("Você precisa estar logado para acessar esta página.");
     window.location.href = "/src/Cadastro-Usuario/cadastro.html";
   }
 
