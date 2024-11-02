@@ -1,69 +1,83 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Perfil - Pegue e Leve</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="https://kit.fontawesome.com/a9d498e403.js" crossorigin="anonymous"></script>
-</head>
-<body>
-  <header>
-    <a href="/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Home/home.html">
-      <div class="logo">
-        <img src="\psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve\src\imagens\Pegue e Leve-Logo-Ícone-Transparente.png" alt="Logo">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil - Pegue e Leve</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/a9d498e403.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <a href="/src/Home/home.html">
+        <div class="logo">
+          <img
+            src="/src/imagens/Pegue e Leve-Logo-Ícone-Transparente.png"
+            alt="Logo"
+          />
+        </div>
+      </a>
+      <div class="search-container">
+        <input type="text" id="search" aria-label="Campo de pesquisa" />
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
       </div>
-    </a>
-    <div class="search-container">
-      <input type="text" id="search" aria-label="Campo de pesquisa">
-      <i class="fa-solid fa-magnifying-glass search-icon"></i>
-    </div>
-    <nav class="navbar">
-      <a href="#">Interesses</a>
-      <a href="#">Categorias</a>
-      <a href="/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html"><i class="fa fa-user"></i></a>
-      <a href="#" class="doar-button">Doar</a>
-    </nav>
-  </header>
+      <nav class="navbar">
+        <a href="#">Interesses</a>
+        <a href="#">Categorias</a>
+        <a href="/src/Cadastro-Usuario/cadastro.html"
+          ><i class="fa fa-user"></i
+        ></a>
+        <a href="/src/Cadastro-Doacoes/doacoes.html" class="doar-button"
+          >Doar</a
+        >
+      </nav>
+    </header>
 
-  <main>
-    <div class="profile-container">
-      <div class="profile-card">
-        <!-- Foto de perfil -->
-        <div class="profile-picture">
-          <img src="\psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve\src\Perfil\imagens\perfil.png" alt="Foto do usuário">
-        </div>
+    <main>
+      <div
+        class="profile-container"
+        id="profile-container"
+        style="display: none"
+      >
+        <div class="profile-card">
+          <!-- Foto de perfil -->
+          <div class="profile-picture">
+            <img src="/src/Perfil/imagens/perfil.png" alt="Foto do usuário" />
+          </div>
 
-        <!-- Avaliação -->
-        <div class="profile-rating">
-          <i class="fa fa-star"></i>
-          <i class="fa fa-star"></i>
-          <i class="fa fa-star"></i>
-          <i class="fa fa-star"></i>
-          <i class="fa fa-star-half-alt"></i>
-        </div>
+          <!-- Avaliação -->
+          <div class="profile-rating">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half-alt"></i>
+          </div>
 
-        <!-- Botões de Doações e Interesses -->
-        <div class="button-group">
-          <button class="donations-button">Doações</button>
-          <button class="interests-button">Interesses</button>
-        </div>
+          <!-- Botões de Doações e Interesses -->
+          <div class="button-group">
+            <button class="donations-button">Doações</button>
+            <button class="interests-button">Interesses</button>
+          </div>
 
-        <!-- Informações do Perfil -->
-        <div class="profile-info">
-          <div class="profile-field field1">Email: usuario@example.com</div>
-          <div class="profile-field field2">Data de Nascimento: 01/01/2000</div>
-          <div class="profile-field field3">Telefone: (11) 12345-6789</div>
-          <div class="profile-field field4">Cidade: São Paulo</div>
+          <!-- Informações do Perfil -->
+          <div class="profile-info">
+            <div class="profile-field field1">Email:</div>
+            <div class="profile-field field2">Data de Nascimento:</div>
+            <div class="profile-field field3">Telefone:</div>
+            <div class="profile-field field4">Cidade:</div>
+          </div>
         </div>
       </div>
-    </div>
-  </main>
+    </main>
 
-  <footer>
-    <p>&copy; 2024 - Pegue e Leve. Todos os direitos reservados.</p>
-  </footer>
+    <footer>
+      <p>&copy; 2024 - Pegue e Leve. Todos os direitos reservados.</p>
+    </footer>
 
-  <script src="js/home.js"></script>
-</body>
+    <script src="js/perfil.js"></script>
+  </body>
 </html>

@@ -1,33 +1,44 @@
 document.addEventListener("DOMContentLoaded", function () {
-    let currentIndex = 0;
-    const slides = document.querySelectorAll(".carousel-slide");
-    const totalSlides = slides.length;
-  
-    const prevButton = document.querySelector(".prev");
-    const nextButton = document.querySelector(".next");
-  
-    function updateSlide(index) {
-      slides.forEach((slide, i) => {
-        slide.classList.remove("active");
-        if (i === index) {
-          slide.classList.add("active");
-        }
-      });
+  const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
+  const profileContainer = document.getElementById("profile-container");
+
+  if (usuarioLogado) {
+    profileContainer.style.display = "block"; // Exibe o perfil se o usuário estiver logado
+  } else {
+    alert("Você precisa estar logado para acessar esta página.");
+    window.location.href = "/src/Cadastro-Usuario/cadastro.html";
+  }
+
+  // Função para carregar dados do LocalStorage e exibir no perfil
+  function carregarPerfil() {
+    const usuario = JSON.parse(localStorage.getItem("usuario"));
+
+    if (usuario) {
+      // Atualiza as informações do perfil com os dados do LocalStorage
+      document.querySelector(
+        ".profile-info .field1"
+      ).textContent = `Email: ${usuario.email}`;
+      document.querySelector(
+        ".profile-info .field2"
+      ).textContent = `Data de Nascimento: ${usuario.dataNascimento}`;
+      document.querySelector(
+        ".profile-info .field3"
+      ).textContent = `Telefone: ${usuario.telefone}`;
+      document.querySelector(
+        ".profile-info .field4"
+      ).textContent = `Cidade: ${usuario.cidade}`;
+
+      // Verifica se existe uma imagem de perfil salva e a exibe
+      if (usuario.foto) {
+        document.querySelector(".profile-picture img").src = usuario.foto;
+      }
+    } else {
+      // Caso não exista um usuário logado, exibe uma mensagem ou redireciona
+      alert("Nenhum usuário logado. Por favor, faça o login.");
+      window.location.href = "/src/Cadastro-Usuario/cadastro.html";
     }
-  
-    function showNextSlide() {
-      currentIndex = (currentIndex + 1) % totalSlides;
-      updateSlide(currentIndex);
-    }
-  
-    function showPrevSlide() {
-      currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
-      updateSlide(currentIndex);
-    }
-  
-    nextButton.addEventListener("click", showNextSlide);
-    prevButton.addEventListener("click", showPrevSlide);
-  
-    setInterval(showNextSlide, 5000);
-  });
-  
+  }
+
+  // Carrega o perfil ao iniciar a página
+  carregarPerfil();
+});
