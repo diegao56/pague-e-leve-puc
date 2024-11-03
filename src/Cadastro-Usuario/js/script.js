@@ -6,12 +6,12 @@ document.addEventListener("DOMContentLoaded", function () {
   if (usuarioLogado) {
     // Usuário está logado
     entrarButton.textContent = "Perfil";
-    entrarButton.href = "/src/Perfil/perfil.html";
+    entrarButton.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Perfil/perfil.html";
     doarButton.style.display = "inline-block"; // Exibe o botão "Doar"
   } else {
     // Usuário não está logado
     entrarButton.textContent = "Entrar";
-    entrarButton.href = "/src/Cadastro-Usuario/cadastro.html";
+    entrarButton.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html";
     doarButton.style.display = "none"; // Oculta o botão "Doar" para usuários não logados
   }
 
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (usuarioEncontrado) {
       alert("Login realizado com sucesso!");
-      window.location.href = "/src/Home/home.html";
+      window.location.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Home/home.html";
     } else {
       alert("Email ou senha inválidos. Tente novamente.");
     }

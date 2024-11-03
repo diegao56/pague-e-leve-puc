@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
     doacaoFormContainer.style.display = "block"; // Exibe o formulário se o usuário estiver logado
   } else {
     alert("Você precisa estar logado para acessar esta página.");
-    window.location.href = "/src/Cadastro-Usuario/cadastro.html";
+    window.location.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html";
   }
 
   // Validações dos campos do formulário e reset após salvar

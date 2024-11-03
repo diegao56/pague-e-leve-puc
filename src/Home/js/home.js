@@ -6,14 +6,14 @@ document.addEventListener("DOMContentLoaded", function () {
   if (usuarioLogado) {
     // Usuário está logado
     entrarButton.textContent = "Perfil";
-    entrarButton.href = "/src/Perfil/perfil.html";
+    entrarButton.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Perfil/perfil.html";
     entrarButton.classList.add("perfil-estilo");
     entrarButton.classList.remove("entrar-estilo"); 
     doarButton.style.display = "inline-block"; // Exibe o botão "Doar"
   } else {
     // Usuário não está logado
     entrarButton.textContent = "Entrar";
-    entrarButton.href = "/src/Cadastro-Usuario/cadastro.html";
+    entrarButton.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html";
     entrarButton.classList.add("entrar-estilo"); 
     entrarButton.classList.remove("perfil-estilo");
     doarButton.style.display = "none"; // Oculta o botão "Doar"
