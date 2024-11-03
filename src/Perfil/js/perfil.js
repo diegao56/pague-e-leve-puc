@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
     profileContainer.style.display = "block"; // Exibe o perfil se o usuário estiver logado
   } else {
     alert("Você precisa estar logado para acessar esta página.");
-    window.location.href = "/src/Cadastro-Usuario/cadastro.html";
+    window.location.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html";
   }
 
   // Função para carregar dados do LocalStorage e exibir no perfil
@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
     } else {
       // Caso não exista um usuário logado, exibe uma mensagem ou redireciona
       alert("Nenhum usuário logado. Por favor, faça o login.");
-      window.location.href = "/src/Cadastro-Usuario/cadastro.html";
+      window.location.href = "/psg-ads-2024-2-p7-proj-tidai-t1-pegue-e-leve/src/Cadastro-Usuario/cadastro.html";
     }
   }
 

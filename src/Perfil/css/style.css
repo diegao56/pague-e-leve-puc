@@ -237,6 +237,85 @@ header nav a:last-child {
   }
 }
 
+@media (max-width: 480px) {
+  /* Ajuste o cabeçalho para empilhar elementos e otimizar espaço */
+  header {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  /* Reduza o tamanho da logo para caber melhor em telas pequenas */
+  header .logo {
+    width: 30px;
+    height: 30px;
+    margin-right: 0;
+  }
+
+  /* Barra de pesquisa em largura total */
+  .search-container {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  #search {
+    width: 100%;
+  }
+
+  /* Organize os itens do menu de navegação em uma coluna */
+  header nav {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header nav a {
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Centralize e redimensione o container de perfil */
+  .profile-container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  /* Redefina o layout do cartão de perfil para uma coluna */
+  .profile-card {
+    width: 100%;
+    padding: 20px;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+  }
+
+  /* Ajuste a imagem de perfil para telas menores */
+  .profile-picture {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* Botões em linha */
+  .button-group {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .button-group button {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  /* Campos de informações em uma coluna */
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+
+  /* Rodapé */
+  footer {
+    font-size: 13px;
+    padding: 15px 0;
+  }
+}
+
 footer {
   position: fixed;
   bottom: 0;
